@@ -1,6 +1,6 @@
 # 8-Bit Synchronous FIFO using Verilog HDL
 
-A parameterized? No — a synchronous FIFO (First-In, First-Out) design implemented using Verilog HDL, featuring controlled data storage, read/write operations, and status flag generation.
+A synchronous FIFO (First-In, First-Out) design implemented using Verilog HDL, featuring controlled data storage, read/write operations, and status flag generation.
 
 ## Overview
 
